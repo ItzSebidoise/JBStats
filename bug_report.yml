@@ -1,0 +1,30 @@
+name: Bug report
+description: Report a reproducible JBStats issue
+body:
+  - type: markdown
+    attributes:
+      value: Do not include passwords, server credentials, player chat, SteamIDs, or database exports.
+  - type: input
+    id: versions
+    attributes:
+      label: Server, CounterStrikeSharp, and JBStats versions
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Explain what you did and what happened.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant redacted error lines
+      description: Remove secrets and player-identifying data before posting.
